@@ -2,7 +2,6 @@ import time
 import subprocess
 import hashlib
 
-API_KEY = "TEST_ONLY_SECRET_123456"
 
 steps = 10
 position = 0
