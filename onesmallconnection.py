@@ -1,9 +1,19 @@
 import time
+import subprocess
+import yaml
 
-steps = 10
+steps = 20
 position = 0
 
 print("A journey begins...\n")
+
+
+destination = input("Where would you like to walk? ")
+
+subprocess.run(
+    "echo Walking towards " + destination,
+    shell=True
+)
 
 for step in range(1, steps + 1):
     position += 1
